@@ -11,7 +11,7 @@ The releases can be found on PyPi project `mypy-extensions`: https://pypi.org/pr
 * Tag the release with `git tag x.y.z`
 * Make sure you can build: `python3 -m pip install --upgrade build`
 * Build: `python3 -m build`. (output is in folder `dist`)
-* Make sure twine is installed: `python3 -m pip install --upgrade twine==6.0.1`.
-(Note: twine version 6.1.0 has a bug. Once a newer version is released, remove the 6.0.1 version pin)
+* Make sure twine is installed: `python3 -m pip install --upgrade twine`
+* Push tag: `git push origin tag x.y.z`
 * Double check that [actions](https://github.com/python/mypy_extensions/actions) finished successfully for the new tag.
 * Upload to pypi: `python3 -m twine upload dist/*`
